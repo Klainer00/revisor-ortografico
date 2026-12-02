@@ -1,0 +1,6 @@
+﻿NAME                                      CPU %     MEM USAGE / LIMIT     NET I/O
+interesting_bouman                        0.59%     55.88MiB / 7.655GiB   106kB / 3.24MB
+revisor-ortografico-starter-api-1         4.98%     48.36MiB / 7.655GiB   3.33MB / 3.28MB
+revisor-ortografico-starter-dashboard-1   0.48%     50.97MiB / 7.655GiB   3.77kB / 10.6kB
+revisor-ortografico-starter-gateway-1     0.25%     15.05MiB / 7.655GiB   9.83MB / 9.84MB
+revisor-ortografico-starter-modelo-1      99.78%    120.3MiB / 1GiB       3.05MB / 73.5kB

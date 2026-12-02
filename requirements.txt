@@ -1,0 +1,8 @@
+# Lo que necesita el MODELO y la API. Lo demas se agrega segun cada servicio.
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+pillow==12.3.0
+pytesseract==0.3.13
+pyspellchecker==0.9.1
+requests==2.34.2

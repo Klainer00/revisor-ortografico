@@ -1,0 +1,8 @@
+﻿NAME                                      CPU %     MEM USAGE / LIMIT     NET I/O
+sad_cori                                  0.91%     56.66MiB / 7.655GiB   181kB / 6.52MB
+revisor-ortografico-starter-api-2         9.02%     46.94MiB / 7.655GiB   3.31MB / 3.31MB
+revisor-ortografico-starter-modelo-2      95.28%    110.3MiB / 1GiB       3.26MB / 74.7kB
+revisor-ortografico-starter-api-1         1.60%     49.77MiB / 7.655GiB   8.68MB / 8.66MB
+revisor-ortografico-starter-dashboard-1   0.41%     50.97MiB / 7.655GiB   4.35kB / 10.6kB
+revisor-ortografico-starter-gateway-1     0.38%     14.95MiB / 7.655GiB   18.5MB / 18.5MB
+revisor-ortografico-starter-modelo-1      96.17%    120.9MiB / 1GiB       8.45MB / 214kB
